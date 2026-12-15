@@ -1,0 +1,26 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime directories at repo root (configured via SLPM_ARCHIVE_ROOT / SLPM_WORK_ROOT)
+/data/
+/work/
+/logs/
+/cache/
+/tmp/
+
+# Large model weights, checkpoints, and multi-GB archives (excluded from git)
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

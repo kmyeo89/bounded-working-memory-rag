@@ -1,0 +1,91 @@
+{
+  "go": true,
+  "min_parse_ok_gate": 0.98,
+  "min_avg_rounds_gate": 1.5,
+  "min_avg_rounds_flare_gate": 1.25,
+  "algorithms": {
+    "recomp_extractive_2k": {
+      "selected": {
+        "ans_f1": 36.94444444444444,
+        "ans_em": 27.500000000000004,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 1.0
+      },
+      "gate_passed": true
+    },
+    "crag_selective_2k": {
+      "selected": {
+        "ans_f1": 30.555555555555554,
+        "ans_em": 25.0,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 1.4083333333333334
+      },
+      "gate_passed": true
+    },
+    "flare_direct_2k": {
+      "selected": {
+        "theta": 0.6,
+        "k_step": 3,
+        "min_rounds": 1,
+        "ans_f1": 56.666666666666664,
+        "ans_em": 51.66666666666667,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 1.45
+      },
+      "gate_passed": true
+    },
+    "iter_retgen_2k": {
+      "selected": {
+        "iter_max_rounds": 4,
+        "k_step": 3,
+        "ans_f1": 45.27777777777777,
+        "ans_em": 39.166666666666664,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 4.0
+      },
+      "gate_passed": true
+    },
+    "iter_retgen_native": {
+      "selected": {
+        "iter_max_rounds": 4,
+        "k_step": 3,
+        "ans_f1": 48.19444444444444,
+        "ans_em": 37.5,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 4.0
+      },
+      "gate_passed": true
+    },
+    "ircot_2k": {
+      "selected": {
+        "k_step": 3,
+        "min_rounds": 1,
+        "ans_f1": 55.972222222222214,
+        "ans_em": 48.333333333333336,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 0.9916666666666667,
+        "avg_rounds": 1.85
+      },
+      "gate_passed": true
+    },
+    "ircot_native": {
+      "selected": {
+        "k_step": 3,
+        "min_rounds": 1,
+        "ans_f1": 54.722222222222214,
+        "ans_em": 47.5,
+        "parse_ok_rate": 1.0,
+        "json_ok_rate": 1.0,
+        "avg_rounds": 1.7
+      },
+      "gate_passed": true
+    }
+  },
+  "tune_n": 120,
+  "time": "2026-12-14 17:27:25"
+}

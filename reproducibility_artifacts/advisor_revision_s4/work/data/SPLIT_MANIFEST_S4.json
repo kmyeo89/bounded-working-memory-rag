@@ -1,0 +1,243 @@
+{
+  "seed": 20261207,
+  "track2a": {
+    "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/s4_track2a_splits.json",
+    "sha256": "f237681fbbf197ec5b88c498b68eb97d7f3b7ff145acefa7e601468f204a1006",
+    "cap8": {
+      "cap": 8,
+      "hop_counts": {
+        "2": 109,
+        "3": 133,
+        "4": 32
+      },
+      "n": 274,
+      "G": 53,
+      "G_eff": 39.6808,
+      "max_cluster_size": 8,
+      "max_cluster_frac": 0.0292
+    },
+    "cap3": {
+      "cap": 3,
+      "hop_counts": {
+        "2": 53,
+        "3": 67,
+        "4": 12
+      },
+      "n": 132,
+      "G": 53,
+      "G_eff": 48.1326,
+      "max_cluster_size": 3,
+      "max_cluster_frac": 0.0227
+    },
+    "nested_in_cap8": true
+  },
+  "track3": {
+    "2wiki": {
+      "archive": {
+        "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/2wiki_archive_1m.json",
+        "sha256": "a678cf8a2f79b9314fc61adf56de27d766ed894123517cec64c05aebacd5738b",
+        "n_paras": 9627,
+        "total_tokens_qwen": 1150184,
+        "duplicates": 0,
+        "own_pool_present": false
+      },
+      "exclusions": {
+        "excluded_yesno": 429,
+        "excluded_musique": 831
+      },
+      "musique_train16k_overlap": 0,
+      "yesno_count": 0,
+      "cross_split_cluster_overlap": 0,
+      "splits": {
+        "tune_dev": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/2wiki_tune_dev.json",
+          "sha256": "d0cf1e0ed5f4d5c6b0628e23b9ecb71812786b6b0aabba5a1040c760a886ae44",
+          "hop_counts": {
+            "4": 40,
+            "2": 60
+          },
+          "ks_uniformity": {
+            "n": 280,
+            "ks_d": 0.0376,
+            "p_value": 0.8171,
+            "quartiles": [
+              77,
+              59,
+              78,
+              66
+            ]
+          },
+          "n": 100,
+          "G": 75,
+          "G_eff": 61.7284,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.03
+        },
+        "iter_val": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/2wiki_iter_val.json",
+          "sha256": "023b4ecd7b1ad5b8ff70e3bd9a19b5d0f5331fb976c6cb61d9c7b1df796fe10d",
+          "hop_counts": {
+            "4": 40,
+            "2": 60
+          },
+          "ks_uniformity": {
+            "n": 280,
+            "ks_d": 0.0312,
+            "p_value": 0.9453,
+            "quartiles": [
+              73,
+              72,
+              69,
+              66
+            ]
+          },
+          "n": 100,
+          "G": 77,
+          "G_eff": 62.5,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.03
+        },
+        "blind_holdout": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/private/2wiki_blind_holdout.json",
+          "sha256": "74e4494ffd38f2ccce7e0d9f1926069f99817e70696e4fa8e7a4609573bffbb4",
+          "hop_counts": {
+            "4": 120,
+            "2": 180
+          },
+          "ks_uniformity": {
+            "n": 840,
+            "ks_d": 0.0359,
+            "p_value": 0.2244,
+            "quartiles": [
+              197,
+              216,
+              200,
+              227
+            ]
+          },
+          "n": 300,
+          "G": 221,
+          "G_eff": 176.4706,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.01
+        },
+        "blind_holdout_32k_nested": {
+          "hop_counts": {
+            "4": 48,
+            "2": 72
+          },
+          "n": 120,
+          "G": 120,
+          "G_eff": 120.0,
+          "max_cluster_size": 1,
+          "max_cluster_frac": 0.0083
+        },
+        "blind_holdout_4h": {
+          "n": 120,
+          "G": 86,
+          "G_eff": 68.5714,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.025
+        }
+      }
+    },
+    "hotpot": {
+      "archive": {
+        "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/hotpot_archive_1m.json",
+        "sha256": "07c57ad03a69b1aca4cd52c783c63c2cf7873497f0a5a560b0ad73af48786991",
+        "n_paras": 8361,
+        "total_tokens_qwen": 1150032,
+        "duplicates": 0,
+        "own_pool_present": false
+      },
+      "exclusions": {
+        "excluded_yesno": 0,
+        "excluded_musique": 734
+      },
+      "musique_train16k_overlap": 0,
+      "yesno_count": 0,
+      "cross_split_cluster_overlap": 0,
+      "splits": {
+        "tune_dev": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/hotpot_tune_dev.json",
+          "sha256": "0e4f93873885a92a28f23cd819aa08b12e8ce55e0f8a5b209f69668ea815b418",
+          "hop_counts": {
+            "2": 100
+          },
+          "ks_uniformity": {
+            "n": 200,
+            "ks_d": 0.095,
+            "p_value": 0.0507,
+            "quartiles": [
+              36,
+              62,
+              51,
+              51
+            ]
+          },
+          "n": 100,
+          "G": 96,
+          "G_eff": 92.5926,
+          "max_cluster_size": 2,
+          "max_cluster_frac": 0.02
+        },
+        "iter_val": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/hotpot_iter_val.json",
+          "sha256": "504042e9292bfb4a5eef5e55162d668d714cc5bd3f13af514966b07bb8eea834",
+          "hop_counts": {
+            "2": 100
+          },
+          "ks_uniformity": {
+            "n": 200,
+            "ks_d": 0.0552,
+            "p_value": 0.5651,
+            "quartiles": [
+              46,
+              47,
+              55,
+              52
+            ]
+          },
+          "n": 100,
+          "G": 90,
+          "G_eff": 81.9672,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.03
+        },
+        "blind_holdout": {
+          "path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/data/private/hotpot_blind_holdout.json",
+          "sha256": "5b1102e371dfa337e447151c5b0e209fefb2def78086279d107ee73da1fe59a0",
+          "hop_counts": {
+            "2": 300
+          },
+          "ks_uniformity": {
+            "n": 600,
+            "ks_d": 0.0256,
+            "p_value": 0.8215,
+            "quartiles": [
+              153,
+              158,
+              145,
+              144
+            ]
+          },
+          "n": 300,
+          "G": 273,
+          "G_eff": 251.3966,
+          "max_cluster_size": 3,
+          "max_cluster_frac": 0.01
+        },
+        "blind_holdout_32k_nested": {
+          "hop_counts": {
+            "2": 120
+          },
+          "n": 120,
+          "G": 120,
+          "G_eff": 120.0,
+          "max_cluster_size": 1,
+          "max_cluster_frac": 0.0083
+        }
+      }
+    }
+  }
+}

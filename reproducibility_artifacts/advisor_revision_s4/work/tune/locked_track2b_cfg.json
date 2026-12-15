@@ -1,0 +1,99 @@
+{
+  "go": true,
+  "best_step": 1500,
+  "best_tau": 0.07,
+  "best_beta_q0": 0.5,
+  "ckpt_path": "C:/Users/durkd/wk/Semantic_latent_path_model_01/s4_advisor_tmp/work/ckpts/phi4_L21_rbs\\phi4_L21_s1500.pt",
+  "step_tau_grid": [
+    {
+      "step": 600,
+      "tau": 0.03,
+      "awm_comp_34h": 22.0,
+      "awm_rec_34h": 60.5
+    },
+    {
+      "step": 600,
+      "tau": 0.05,
+      "awm_comp_34h": 24.0,
+      "awm_rec_34h": 60.83333333333333
+    },
+    {
+      "step": 600,
+      "tau": 0.07,
+      "awm_comp_34h": 25.0,
+      "awm_rec_34h": 60.0
+    },
+    {
+      "step": 900,
+      "tau": 0.03,
+      "awm_comp_34h": 23.5,
+      "awm_rec_34h": 61.958333333333336
+    },
+    {
+      "step": 900,
+      "tau": 0.05,
+      "awm_comp_34h": 24.0,
+      "awm_rec_34h": 62.04166666666667
+    },
+    {
+      "step": 900,
+      "tau": 0.07,
+      "awm_comp_34h": 23.5,
+      "awm_rec_34h": 61.12499999999999
+    },
+    {
+      "step": 1200,
+      "tau": 0.03,
+      "awm_comp_34h": 23.5,
+      "awm_rec_34h": 62.58333333333332
+    },
+    {
+      "step": 1200,
+      "tau": 0.05,
+      "awm_comp_34h": 26.0,
+      "awm_rec_34h": 64.29166666666666
+    },
+    {
+      "step": 1200,
+      "tau": 0.07,
+      "awm_comp_34h": 26.5,
+      "awm_rec_34h": 64.33333333333333
+    },
+    {
+      "step": 1500,
+      "tau": 0.03,
+      "awm_comp_34h": 26.0,
+      "awm_rec_34h": 65.29166666666666
+    },
+    {
+      "step": 1500,
+      "tau": 0.05,
+      "awm_comp_34h": 27.0,
+      "awm_rec_34h": 64.91666666666666
+    },
+    {
+      "step": 1500,
+      "tau": 0.07,
+      "awm_comp_34h": 28.999999999999996,
+      "awm_rec_34h": 65.33333333333333
+    }
+  ],
+  "beta_grid": [
+    {
+      "beta_q0": 0.0,
+      "awm_comp_34h": 28.999999999999996,
+      "awm_rec_34h": 65.33333333333333
+    },
+    {
+      "beta_q0": 0.3,
+      "awm_comp_34h": 31.5,
+      "awm_rec_34h": 69.45833333333333
+    },
+    {
+      "beta_q0": 0.5,
+      "awm_comp_34h": 34.0,
+      "awm_rec_34h": 70.45833333333333
+    }
+  ],
+  "time": "2026-12-15 15:57:01"
+}

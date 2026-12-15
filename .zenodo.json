@@ -1,0 +1,35 @@
+{
+  "title": "Bounded Working-Memory Context Assembly Outperforms Long-Context Prompting in Single-Backbone Multi-Hop Reasoning",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Standalone source code, guardrail tests, figure/audit scripts, and SHA-256-verified compact reproducibility artifacts for bounded working-memory context assembly in single-backbone multi-hop reasoning (S0-S4).",
+  "creators": [
+    {
+      "name": "Yeo, Kangmo",
+      "affiliation": "Independent Researcher, Republic of Korea"
+    },
+    {
+      "name": "Lee, Youna",
+      "affiliation": "Independent Researcher, Republic of Korea"
+    },
+    {
+      "name": "Kim, Soo-Hyung",
+      "affiliation": "College of AI Convergence, Chonnam National University, Gwangju, Republic of Korea"
+    }
+  ],
+  "keywords": [
+    "multi-hop reasoning",
+    "retrieval-augmented generation",
+    "bounded working memory",
+    "KV cache",
+    "LoRA",
+    "Scientific Reports"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/kmyeo89/bounded-working-memory-rag",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "go": false,
+  "gates": {
+    "phi4_mini": {
+      "backbone": "phi4_mini",
+      "n": 60,
+      "json_ok_rate": 0.95,
+      "truncation_rate": 0.03333333333333333,
+      "rope_safe_32k_cap": 32000,
+      "kv_mib_per_1k": 128.0,
+      "gate_passed": false
+    },
+    "ministral_8b": {
+      "backbone": "ministral_8b",
+      "n": 60,
+      "json_ok_rate": 0.9833333333333333,
+      "truncation_rate": 0.0,
+      "rope_safe_32k_cap": 31413,
+      "kv_mib_per_1k": 144.0,
+      "gate_passed": true
+    },
+    "qwen3_4b": {
+      "backbone": "qwen3_4b",
+      "n": 60,
+      "json_ok_rate": 1.0,
+      "truncation_rate": 0.0,
+      "rope_safe_32k_cap": 32000,
+      "kv_mib_per_1k": 144.0,
+      "gate_passed": true
+    }
+  }
+}

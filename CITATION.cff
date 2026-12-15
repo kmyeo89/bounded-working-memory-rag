@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or reproducibility archive, please cite the Scientific Reports article below."
+title: "Bounded Working-Memory Context Assembly Outperforms Long-Context Prompting in Single-Backbone Multi-Hop Reasoning"
+type: software
+license: MIT
+repository-code: "https://github.com/kmyeo89/bounded-working-memory-rag"
+url: "https://github.com/kmyeo89/bounded-working-memory-rag"
+authors:
+  - family-names: Yeo
+    given-names: Kangmo
+    affiliation: "Independent Researcher, Republic of Korea"
+  - family-names: Lee
+    given-names: Youna
+    affiliation: "Independent Researcher, Republic of Korea"
+  - family-names: Kim
+    given-names: Soo-Hyung
+    email: shkim@jnu.ac.kr
+    affiliation: "College of AI Convergence, Chonnam National University, Gwangju, Republic of Korea"
+keywords:
+  - multi-hop question answering
+  - retrieval-augmented generation
+  - bounded working memory
+  - context assembly
+  - key-value cache
+  - LoRA adapter toggling
+  - reproducibility

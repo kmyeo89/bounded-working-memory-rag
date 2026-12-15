@@ -1,0 +1,399 @@
+{
+  "description": "Supplementary Table S6 Sealed Artifact SHA-256 Manifest (49 files: 30 S0-S3P4 + 19 S4)",
+  "total_files": 49,
+  "bundled_files": 33,
+  "files": [
+    {
+      "index": 1,
+      "panel": "A",
+      "archive_relative_path": "latent_working_memory_s1/results/s0/S0_SUMMARY.json",
+      "bytes": 3809,
+      "sha256": "1C49D09DF6D3A81669BAF609A1AEA13B4061FF4A45F4393D09BE1DB7028F7BC3",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 2,
+      "panel": "A",
+      "archive_relative_path": "latent_working_memory_s1/results/s1/final/S1_RESULT.json",
+      "bytes": 1788255,
+      "sha256": "DEE6B6E2E39D45AAD433B6CBEDA3FBEB6CEFB180DE115A278936D74461AD6AF3",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 3,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s2/final/FINAL_RESULT.json",
+      "bytes": 141736,
+      "sha256": "36E63E7B64A9CCAF8A9E523D3B3DC0CB2B8DB469FEFBB6D8FF05BA9E4E35AF44",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 4,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s2/LATENCY_BS1_N30.json",
+      "bytes": 8070,
+      "sha256": "68DBF5072267C63ADBCEC7FA0961F0509E38E285F9EAB587CF27DF06DE7AAB17",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 5,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s2/confirm_32k_n600/CONFIRM_32K_N600_RESULT.json",
+      "bytes": 31320,
+      "sha256": "7F3A6FCA86A49A3F6079B6F29295DF45DA2778F326A7697E4E354A025523A8EA",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 6,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s2/confirm_32k_n600/raw/full_32k_nested_32k_n600.jsonl",
+      "bytes": 708502,
+      "sha256": "80A4220DA6CFA26AF4D532DC4BA61D53F596E6B1DA9FE80180B5CE551DB554B4",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 7,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s3_p1/FINAL_P1_RESULT.json",
+      "bytes": 108535,
+      "sha256": "BA6B69C6001079684E70E819D0C9B85961D056DDED9BDE06E6C976C3D2D95778",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 8,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s3_p1/P1B_SUPREC_ADDENDUM.json",
+      "bytes": 23964,
+      "sha256": "5B88ED4CE7D35FA3B77AC02692D6DE2A8FEA94A71E1D093FA3364B31C27150AB",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 9,
+      "panel": "A",
+      "archive_relative_path": "unified_lora_s3_p2/final/final_summary.json",
+      "bytes": 2360868,
+      "sha256": "1C6BF852A0757F7D182110148F14E1B1E7A9B1B1AE33D62A2E73E252914DCE2B",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 10,
+      "panel": "A",
+      "archive_relative_path": "unified_lora_s3_p2/final/LATENCY_P2_BS1_N30.json",
+      "bytes": 2441,
+      "sha256": "FEAA395B3123758AFB2C3D3EA7E0D3F04FA3CA3FB0DD66F22E4569C9AAA5624B",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 11,
+      "panel": "A",
+      "archive_relative_path": "unified_lora_s3_p2/P2_K4_C16205_ADDENDUM.json",
+      "bytes": 11174,
+      "sha256": "5180F02346300AF22A53C948429B4AF89FDEF20C6C9DA72BF852477609E47964",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 12,
+      "panel": "A",
+      "archive_relative_path": "verify_re_retrieve_s3_p3/final/final_summary.json",
+      "bytes": 41785,
+      "sha256": "A370535A5E8B1B9A6DEFA2BEE2FB32693C545199FB7A83E531A85D904E637564",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 13,
+      "panel": "A",
+      "archive_relative_path": "verify_re_retrieve_s3_p3/final/LATENCY_P3_BS1_N30.json",
+      "bytes": 3918,
+      "sha256": "73E789F12BD0BB0D9D6569CC850C087F34E4C548C699B5F7004962A12586F413",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 14,
+      "panel": "A",
+      "archive_relative_path": "verify_re_retrieve_s3_p3/tune/locked_p3_config.json",
+      "bytes": 12255,
+      "sha256": "DA37BA43E7252CFADD6866C85F96A9BB459B6BDE753314A6C1E2B2A82F2B77B3",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 15,
+      "panel": "A",
+      "archive_relative_path": "working_memory_s3_p1/raw/p1a_w32000_n120.jsonl",
+      "bytes": 98504,
+      "sha256": "9CC88EA5A15BF5FFE896A3CECBE70AB4535FDDE82780FF99FD001704FCAA34B5",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 16,
+      "panel": "A",
+      "archive_relative_path": "verify_re_retrieve_s3_p3/raw/qa_p3_reret_w2048_n600.jsonl",
+      "bytes": 892269,
+      "sha256": "6948DE1CCEF8FC6DE9504B9B57B15C3177B99D0A18F0ED28D740EFF4679B4CA6",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 17,
+      "panel": "A",
+      "archive_relative_path": "verify_re_retrieve_s3_p3/CROSS_SPRINT_MASTER_ADDENDUM.json",
+      "bytes": 358684,
+      "sha256": "A33B8B5CA889A012E28E78CBAAF5BF0C1823FEEC02041A3E23DDB0AADDB10EE3",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 18,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/exp1_c3_w32000_summary.json",
+      "bytes": 209555,
+      "sha256": "633EF43AA8C5A3BE2E9EC6D50CFB425B9F6D692E821506B71D380096C5D7A57B",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 19,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/LATENCY_C3_BS1_N30.json",
+      "bytes": 564,
+      "sha256": "E3A85B86F1C5A235302541BC4A0CEE288253F875939E0F03786EEC34BD1AE08F",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 20,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/raw/qa_c3_w32000_n600.jsonl",
+      "bytes": 506433,
+      "sha256": "A6EA4A1C1028B206743A496339F3F5B3136A21F383ED9D70681595901FD6DE28",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 21,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/tune/locked_p4_config.json",
+      "bytes": 28747,
+      "sha256": "AB5798DD0EDED974A9EE2E53EC531518EA1295F938471E2B05AA53CD19C5E730",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 22,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/exp2_p4_final_summary.json",
+      "bytes": 212481,
+      "sha256": "8FC9B02D52313405A4C323CFEE50197A228147B499E048C29392A38391383767",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 23,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/LATENCY_P4_BS1_N30.json",
+      "bytes": 4554,
+      "sha256": "CCE79D9032AF3DF145006D6B4CA74C9E7EAA6B96239BAE3CBCC5E7CB8F31A7F1",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 24,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/raw/qa_p4_r4_m2_n600.jsonl",
+      "bytes": 865102,
+      "sha256": "B5DAF63182C37D00A42541874CC82E32218702277520B9338CAE67F40EDCD023",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 25,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/raw/qa_p4b_r4_nom2_n600.jsonl",
+      "bytes": 864426,
+      "sha256": "090748A9D0FC07388539961F0CFE9F62DE0180C402F78CB786E63880CF8E5609",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 26,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/tune/locked_exp3_config.json",
+      "bytes": 7122,
+      "sha256": "D299F6263674DF9F12E6A6B25B9AA00C51EE1DB90216F12E1A11150347356577",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 27,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/exp3_single4b_summary.json",
+      "bytes": 101888,
+      "sha256": "E3F4B0855262451F60FE471E4762B8C61F3BDC1434EAB3628783B38FE452CCD6",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 28,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/final/LATENCY_EXP3_BS1_N30.json",
+      "bytes": 4079,
+      "sha256": "C08574EF2DD122097C991540C867611AF1BA82189ABB7304D5D62FC92F4474BD",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 29,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/raw/qa_exp3_p4_single4b_n600.jsonl",
+      "bytes": 866034,
+      "sha256": "2D704DEFE55D2AA2735F91769F6D472BFE390B8DECA120570516600EC9DDBDE5",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 30,
+      "panel": "A",
+      "archive_relative_path": "stepwise_reduce_s3_p4/tune/locked_p5_config.json",
+      "bytes": 11996,
+      "sha256": "DD23D337087B65F86AD023E88D20C0D1412582DE8E6526C08843C59D0CE1E1C2",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 31,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/final/s4_track1_summary.json",
+      "bytes": 104276,
+      "sha256": "5FA5A8E50160405FB4A26FD913227D1034C1F6E3A2980D042D06EB7A71207432",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 32,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/final/s4_track1_latency_n30.json",
+      "bytes": 6615,
+      "sha256": "892D946669B0FBDABE862DC6A3A2539146F4F3A8859A3AD348B3FCAEAC2A7446",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 33,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/final/s4_track2_summary.json",
+      "bytes": 162711,
+      "sha256": "30FEA35487C526807B88DB59A8F0ED6BE38C4E5C2ECEDB885A738D5DB9060AAA",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 34,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/final/s4_track3_summary.json",
+      "bytes": 194731,
+      "sha256": "0AF71F321B03A28C5134DF352B7F567245295DDF7B786552F365A79CC37AEB6D",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 35,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/tune/locked_track1_cfg.json",
+      "bytes": 2257,
+      "sha256": "935DA81720D292D441767BEEC3517344AF7E8CAFF37FE9EFA4BB1B9E32CE85FF",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 36,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/tune/locked_track2a_cfg.json",
+      "bytes": 759,
+      "sha256": "BC20C6FDB1BCC5F8A98066513691D0BCEAC38AB7FA99404382D0DF1CBE01E74F",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 37,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/tune/locked_track2b_cfg.json",
+      "bytes": 2112,
+      "sha256": "4E5AAF47C80DAB47E0A1E1AAF71B4E1AF547673EAC20B8D2CD8CB91688C4F646",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 38,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/tune/locked_track3_cfg.json",
+      "bytes": 560,
+      "sha256": "E36E3F7948A12D3EC5598650448E9C82ACBDC034E3CC90DE1D80AC26056A234B",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 39,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/SPLIT_MANIFEST_S4.json",
+      "bytes": 6964,
+      "sha256": "5C8261FA14533C2FBE0D15F52C13DA8140C5693DE1D3B0DFAE314126DF2D21A5",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 40,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/s4_track2a_splits.json",
+      "bytes": 19552,
+      "sha256": "F237681FBBF197EC5B88C498B68EB97D7F3B7FF145ACEFA7E601468F204A1006",
+      "bundled_in_repo": true
+    },
+    {
+      "index": 41,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/2wiki_archive_1m.json",
+      "bytes": 5510063,
+      "sha256": "A678CF8A2F79B9314FC61ADF56DE27D766ED894123517CEC64C05AEBACD5738B",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 42,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/2wiki_tune_dev.json",
+      "bytes": 69676,
+      "sha256": "D0CF1E0ED5F4D5C6B0628E23B9ECB71812786B6B0AABBA5A1040C760A886AE44",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 43,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/2wiki_iter_val.json",
+      "bytes": 69904,
+      "sha256": "023B4ECD7B1AD5B8FF70E3BD9A19B5D0F5331FB976C6CB61D9C7B1DF796FE10D",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 44,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/private/2wiki_blind_holdout.json",
+      "bytes": 218418,
+      "sha256": "74E4494FFD38F2CCCE7E0D9F1926069F99817E70696E4FA8E7A4609573BFFBB4",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 45,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/hotpot_archive_1m.json",
+      "bytes": 5764835,
+      "sha256": "07C57AD03A69B1ACA4CD52C783C63C2CF7873497F0A5A560B0AD73AF48786991",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 46,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/hotpot_tune_dev.json",
+      "bytes": 64516,
+      "sha256": "0E4F93873885A92A28F23CD819AA08B12E8CE55E0F8A5B209F69668EA815B418",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 47,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/hotpot_iter_val.json",
+      "bytes": 64296,
+      "sha256": "504042E9292BFB4A5EEF5E55162D668D714CC5BD3F13AF514966B07BB8EEA834",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 48,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/data/private/hotpot_blind_holdout.json",
+      "bytes": 202461,
+      "sha256": "5B1102E371DFA337E447151C5B0E209FEFB2DEF78086279D107EE73DA1FE59A0",
+      "bundled_in_repo": false
+    },
+    {
+      "index": 49,
+      "panel": "B",
+      "archive_relative_path": "advisor_revision_s4/work/ckpts/phi4_L21_rbs/phi4_L21_s1500.pt",
+      "bytes": 76694155,
+      "sha256": "BC4A89D61B1D76C818D612BE735104A8AE1F0C9EBC7E24E38FBBCAB2D04FA954",
+      "bundled_in_repo": false
+    }
+  ]
+}
